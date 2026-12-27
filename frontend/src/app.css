@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body{@apply bg-indigo-50 text-slate-800}
+input,select,textarea{@apply border border-slate-300 rounded px-2 py-1.5 bg-white w-full}
+button{@apply rounded bg-indigo-600 hover:brightness-110 text-white px-3 py-1.5 cursor-pointer disabled:opacity-50}
+.box{@apply bg-white border border-indigo-100 rounded-2xl p-4 shadow-sm}
+th{@apply text-left p-2 bg-indigo-50 text-indigo-900}
+td{@apply text-left p-2 border-b border-indigo-50}

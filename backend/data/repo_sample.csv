@@ -1,0 +1,41 @@
+timestamp,source_ip,dest_ip,protocol,action,threat_label,log_type,bytes_transferred,user_agent,request_path
+2024-05-23T00:00:00,192.168.1.242,192.168.1.167,SSH,allowed,malicious,application,17806,SQLMap/1.6-dev,/etc/passwd?nmap
+2024-08-30T00:00:00,114.207.221.220,192.168.1.87,HTTP,allowed,malicious,application,14825,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",/wp-login.php?DROP TABLE
+2024-05-24T00:00:00,43.68.136.224,192.168.1.9,UDP,allowed,malicious,ids,15992,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",/?nmap
+2024-08-08T00:00:00,192.168.1.60,192.168.1.78,SSH,blocked,malicious,firewall,8699,Nmap Scripting Engine,/etc/passwd?sqlmap
+2024-03-07T00:00:00,103.172.167.96,192.168.1.1,ICMP,allowed,malicious,application,34320,curl/7.64.1,/?UNION SELECT
+2024-05-12T00:00:00,13.221.29.40,192.168.1.8,UDP,blocked,malicious,application,2845,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36",/?UNION SELECT
+2024-07-20T00:00:00,30.175.227.138,192.168.1.221,ICMP,blocked,malicious,ids,44994,Nmap Scripting Engine,/?/etc/passwd
+2024-06-05T00:00:00,144.138.68.192,192.168.1.79,TCP,blocked,malicious,firewall,15346,curl/7.64.1,/?hydra
+2024-05-10T00:00:00,161.77.216.164,192.168.1.108,TCP,allowed,malicious,application,37848,curl/7.64.1,/?DROP TABLE
+2024-09-21T00:00:00,93.225.253.213,192.168.1.83,TCP,blocked,malicious,firewall,40266,SQLMap/1.6-dev,/?hydra
+2024-02-16T00:00:00,69.180.240.175,192.168.1.223,TCP,blocked,malicious,ids,46365,Nmap Scripting Engine,/?/etc/passwd
+2024-06-09T00:00:00,95.91.54.172,192.168.1.231,TCP,allowed,malicious,firewall,13103,SQLMap/1.6-dev,/?UNION SELECT
+2024-06-15T00:00:00,87.6.151.142,192.168.1.99,TCP,allowed,malicious,firewall,30871,curl/7.64.1,/?nmap
+2024-03-25T00:00:00,87.6.151.142,192.168.1.180,ICMP,blocked,malicious,ids,12540,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36",/?hydra
+2024-02-09T00:00:00,57.115.151.72,192.168.1.204,HTTPS,allowed,malicious,application,5621,curl/7.64.1,/secure?UNION SELECT
+2024-08-03T00:00:00,192.168.1.79,192.168.1.79,ICMP,blocked,suspicious,application,39511,SQLMap/1.6-dev,/?backup.sql
+2024-01-21T00:00:00,225.184.81.55,192.168.1.60,TCP,allowed,suspicious,firewall,28656,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36",/?..\..\etc\passwd
+2024-02-12T00:00:00,246.196.87.27,192.168.1.214,HTTPS,allowed,suspicious,firewall,39215,Nmap Scripting Engine,/secure?phpmyadmin
+2024-10-05T00:00:00,192.168.1.162,192.168.1.152,ICMP,allowed,suspicious,firewall,3573,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",/?phpmyadmin
+2024-06-08T00:00:00,192.168.1.81,192.168.1.76,ICMP,allowed,suspicious,application,8785,SQLMap/1.6-dev,/?..\..\etc\passwd
+2024-12-06T00:00:00,21.219.60.222,192.168.1.80,HTTP,allowed,suspicious,ids,39573,Nmap Scripting Engine,/admin?phpmyadmin
+2024-11-18T00:00:00,49.138.115.36,192.168.1.146,HTTPS,blocked,suspicious,firewall,29776,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",/login?..\..\etc\passwd
+2024-09-16T00:00:00,242.3.175.185,192.168.1.122,SSH,blocked,suspicious,ids,42340,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",/root?admin
+2024-01-06T00:00:00,189.27.174.190,192.168.1.4,HTTP,allowed,suspicious,application,41903,Nmap Scripting Engine,/wp-login.php?..\..\etc\passwd
+2024-06-26T00:00:00,24.98.25.92,192.168.1.247,UDP,allowed,suspicious,application,42992,SQLMap/1.6-dev,/?..\..\etc\passwd
+2024-06-25T00:00:00,103.172.167.96,192.168.1.3,HTTP,blocked,suspicious,firewall,36071,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",/login?..\..\etc\passwd
+2024-07-14T00:00:00,43.68.136.224,192.168.1.46,ICMP,blocked,suspicious,application,15616,Nmap Scripting Engine,/?login
+2024-06-30T00:00:00,192.168.1.200,192.168.1.91,FTP,blocked,suspicious,ids,191,Nmap Scripting Engine,/backup?login
+2024-03-23T00:00:00,59.198.75.253,192.168.1.203,HTTP,blocked,suspicious,firewall,12449,curl/7.64.1,/wp-login.php?backup.sql
+2024-10-08T00:00:00,64.224.237.20,192.168.1.71,UDP,allowed,suspicious,firewall,37855,Nmap Scripting Engine,/?login
+2024-11-19T00:00:00,104.187.87.205,192.168.1.233,TCP,blocked,suspicious,ids,22468,Nmap Scripting Engine,/?admin
+2024-02-25T00:00:00,59.151.57.2,192.168.1.56,FTP,allowed,suspicious,application,17576,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36",/download?login
+2024-05-08T00:00:00,166.19.156.163,192.168.1.119,TCP,allowed,suspicious,firewall,17322,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36",/?admin
+2024-02-13T00:00:00,57.115.151.72,192.168.1.46,TCP,blocked,suspicious,application,43937,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36",/?phpmyadmin
+2024-06-10T00:00:00,114.207.221.220,192.168.1.10,TCP,allowed,suspicious,ids,17143,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",/?backup.sql
+2024-05-16T00:00:00,192.168.1.238,192.168.1.74,ICMP,blocked,suspicious,firewall,41389,SQLMap/1.6-dev,/?login
+2024-06-13T00:00:00,187.14.173.168,192.168.1.190,HTTP,blocked,suspicious,ids,5446,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36",/dashboard?login
+2024-11-07T00:00:00,192.168.1.113,192.168.1.142,ICMP,allowed,suspicious,firewall,30072,curl/7.64.1,/?login
+2024-09-01T00:00:00,103.172.167.96,192.168.1.70,TCP,allowed,suspicious,ids,30838,SQLMap/1.6-dev,/?phpmyadmin
+2024-07-10T00:00:00,192.168.1.63,192.168.1.136,ICMP,allowed,suspicious,firewall,40043,Nmap Scripting Engine,/?backup.sql
